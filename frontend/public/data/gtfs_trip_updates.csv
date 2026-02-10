@@ -1,0 +1,2 @@
+trip_id,route_id,vehicle_id,stop_id,arrival_delay,timestamp
+t1,r1,bus_1,s1,30,1700000000
