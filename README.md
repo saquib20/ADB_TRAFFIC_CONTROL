@@ -107,4 +107,23 @@ Neo4j:
 Stores relationships between vehicles, roads, and locations
 Enables traffic pattern and congestion analysis
 
+Sample Queries
+# Redis
+HGETALL vehicle:V_001
+// MongoDB
+db.trips.find({ vehicleId: "V_001" }).sort({ ts: -1 })
+// Neo4j
+MATCH (v:Vehicle)-[:TRAVELS_ON]->(r:Road) RETURN v, r
 
+
+
+Academic Context
+Course: Advanced Database (ADB)
+Focus: Real-time systems and polyglot persistence
+Author
+Saquib Khan
+GitHub: https://github.com/saquib20
+License
+This project is intended for academic and educational use.
+
+If you want it **shorter**, **more technical**, or **professor-report style**, tell me and I’ll rewrite it in seconds 🚀
