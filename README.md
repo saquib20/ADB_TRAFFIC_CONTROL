@@ -15,7 +15,7 @@ A polyglot persistence approach is used:
 
 ---
 
-## 2.1 Roles and Responsibilities, Use Case Handled
+## Roles and Responsibilities, Use Case Handled
 
 | Name | Role | Main Responsibilities | Use Case Handled |
 |------|------|-----------------------|------------------|
