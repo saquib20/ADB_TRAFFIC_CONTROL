@@ -15,6 +15,20 @@ A polyglot persistence approach is used:
 
 ---
 
+## 2.1 Roles and Responsibilities, Use Case Handled
+
+| Name | Role | Main Responsibilities | Use Case Handled |
+|------|------|-----------------------|------------------|
+| Veera Venkat Sai | Live Data Producer (Simulation) | Python simulator, GPS generation, TTL state updates, Redis write patterns | UC1: Update Vehicle Position, UC2: Read Live Vehicle State |
+| Saquib Khan | Graph Model Owner (Neo4j) | Road network graph model, import intersections and roads, route queries, connectivity | UC3: Compute Best Route, UC4: Find Alternate Path Around Incident |
+| Abhilash Anuku | Historical Data Owner (MongoDB) | Trip history schema design, data ingestion, indexing, analytics queries | UC5: Store Trip History, UC6: Retrieve Trip Analytics |
+| Jitendra Chittimothu | Congestion Logic Owner (Redis + Neo4j) | Define congestion rules, compute congestion per segment, bridge Redis ↔ Neo4j | UC7: Detect Congestion Hotspots |
+| Simranjot Kaur | Monitoring & Alerts Owner (Redis + MongoDB) | Define alert thresholds, trigger alerts, store alert logs | UC8: Generate Alert, UC9: Audit Alerts History |
+
+
+
+
+
 ## System Architecture
 
 Vehicle Simulator / External APIs  
